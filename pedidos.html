@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito y Pedidos - FarmaSalud</title>
+    <meta name="description" content="Revisa tu carrito de compras y realiza pedidos en FarmaSalud.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FarmaSalud</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="pedidos.html" class="active">Carrito y Pedidos</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <h2>Tu Carrito de Compras</h2>
+            <div class="carrito-container">
+                <div id="carrito-items" class="carrito-lista">
+                    <!-- Los items del carrito se inyectarán aquí dinámicamente -->
+                    <p class="empty-cart-msg">Tu carrito está vacío actualmente.</p>
+                </div>
+                <div class="carrito-resumen">
+                    <h3>Resumen del Pedido</h3>
+                    <div class="resumen-fila">
+                        <span>Subtotal:</span>
+                        <span id="subtotal-precio">$0.00</span>
+                    </div>
+                    <div class="resumen-fila">
+                        <span>Envío:</span>
+                        <span>$5.00</span>
+                    </div>
+                    <div class="resumen-fila total">
+                        <span>Total:</span>
+                        <span id="total-precio">$0.00</span>
+                    </div>
+                    <button id="btn-procesar-pedido" class="btn btn-block" disabled>Procesar Pedido</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FarmaSalud. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
