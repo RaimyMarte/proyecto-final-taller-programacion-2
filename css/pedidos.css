@@ -1,0 +1,136 @@
+/* Estilos específicos para el Carrito y Pedidos Layout */
+.carrito-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.carrito-lista {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.carrito-item:last-child {
+    border-bottom: none;
+}
+
+.carrito-item-info {
+    display: flex;
+    align-items: center;
+    gap: 2rem; 
+}
+
+.carrito-item-img {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+    font-size: 0.7rem;
+    color: #888;
+    background-color: #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.carrito-item-titulo {
+    margin: 0;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+.carrito-item-precio-unitario {
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+.carrito-item-controles {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.carrito-item-cantidad-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-cantidad {
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.carrito-item-precio-total {
+    width: 70px;
+    text-align: right;
+}
+
+.btn-eliminar {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+}
+
+.carrito-resumen {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.resumen-fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+.resumen-fila.total {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text-color);
+    border-top: 1px solid #e9ecef;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 900px) {
+    .carrito-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .carrito-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+    
+    .carrito-item-info {
+        width: 100%;
+    }
+
+    .carrito-item-controles {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
